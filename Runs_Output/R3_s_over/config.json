@@ -1,0 +1,21 @@
+{
+  "name": "R3_s_over",
+  "model": "yolo11s.pt",
+  "mode": "over",
+  "aug_prob": 0.0,
+  "seed": 0,
+  "epochs": 24,
+  "imgsz": 640,
+  "batch": 16,
+  "n_total": null,
+  "max_repeat": 10.0,
+  "under_ref": "rainy",
+  "weights": null,
+  "cache": "disk",
+  "workers": 2,
+  "optimizer": "AdamW",
+  "lr0": 0.0007,
+  "close_mosaic": 2,
+  "warmup_epochs": 1,
+  "deterministic": true
+}

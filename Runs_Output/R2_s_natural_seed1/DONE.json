@@ -1,0 +1,9 @@
+{
+  "finished": "2026-12-12 23:03:40",
+  "session_seconds": 2913,
+  "gpu": "Tesla T4",
+  "torch": "2.14.1+cu130",
+  "ultralytics": "8.4.235",
+  "train_seconds_total": 2880.68,
+  "seconds_per_epoch": 120.02833333333332
+}
